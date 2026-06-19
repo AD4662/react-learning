@@ -24,6 +24,12 @@ function Counter() {
 
 function EventListener() {
   const [x, setX] = useState(0); 
+
+  useEffect(() => {
+    window.addEventListener("mousemove", (e) => {
+      setX(e.clientX); 
+    })
+  }, [])
   return (
     <>
       <p>x value: {x}</p>
