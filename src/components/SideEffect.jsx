@@ -26,9 +26,16 @@ function EventListener() {
   const [x, setX] = useState(0); 
 
   useEffect(() => {
-    window.addEventListener("mousemove", (e) => {
+
+    const handleMove = (e) => {
       setX(e.clientX); 
-    })
+    }
+    window.addEventListener("mousemove", handleMove);
+
+    // cleanup runs on unmount or dependence changes
+    return () => {
+      window.addEventListener("mousemove", handleMove);
+    }
   }, [])
   return (
     <>
