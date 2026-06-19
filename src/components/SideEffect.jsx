@@ -22,6 +22,14 @@ function Counter() {
   ); 
 }
 
+function EventListener() {
+  const [x, setX] = useState(0); 
+  return (
+    <>
+      <p>x value: {x}</p>
+    </>
+  ); 
+}
 
 export default function SideEffect() {
   const [showCount, setShowCount] = useState(false);  
