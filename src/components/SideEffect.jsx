@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-export default function Counter() {
+function Counter() {
   const [count, setCount] = useState(0); 
 
   useEffect(() => {
