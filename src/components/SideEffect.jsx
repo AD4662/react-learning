@@ -55,7 +55,7 @@ export default function SideEffect() {
       <div></div>
       <br />
       {showCount && <Counter />}
-      
+      <EventListener /> 
     </div>
   );  
 }
