@@ -31,6 +31,7 @@ export default function HomePage() {
     <>
       {user.isAuth ? <h1>Welcome {user.name} 👋</h1> : <h1>Please Sign Up First </h1> }
       <h2>Version 7</h2>
+      <h3>Version 8</h3>
       {/* <button onClick={handleClick}>Click ME</button>
       {showGreeting && <h1>Hello {name}</h1>} */}
       {/* handing input state change */} 
